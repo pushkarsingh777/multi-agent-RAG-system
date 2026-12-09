@@ -1,0 +1,369 @@
+# START-TOGETHER
+## Product Requirements Document (PRD)
+
+**Version:** 1.0  
+**Date:** December 9, 2026  
+**Product:** AI Co-founder Platform  
+**Deployment:** AWS  
+**Target scale:** 10,000+ active users
+
+## 1. Product Overview
+
+Start-Together is an AI-powered multi-agent SaaS platform that helps early-stage startup founders transform their ideas into validated business concepts, functional software products and initial marketing strategies.
+
+The platform consists of three specialized AI agents:
+
+1. **AI Business Strategist:** Validates startup ideas through market research, competitor analysis and business feasibility assessment.
+2. **AI CTO:** Acts as the technical co-founder, guiding technical decisions, designing software architecture, planning development and building functional MVP applications.
+3. **AI CMO:** Develops marketing strategies, brand positioning, social media content and launch campaigns.
+
+## 2. Problem Statement
+
+Early-stage founders often lack the resources, technical expertise and specialized teams required to validate ideas, develop products and market their startups.
+
+Existing AI tools generally address isolated activities rather than providing an integrated startup-building experience.
+
+Start-Together aims to address this gap through three specialized AI agents operating within a shared startup workspace.
+
+## 3. Product Vision
+
+Build an AI-powered startup operating platform that makes business strategy, technical development and marketing assistance accessible to early-stage founders.
+
+**Product positioning:** One founder. Three AI co-founders.
+
+## 4. Target Users
+
+- Non-technical startup founders.
+- Technical startup founders.
+- Student entrepreneurs.
+- Solo founders.
+- Early-stage startup teams.
+
+## 5. Core Product Modules
+
+1. Founder Dashboard
+2. AI Business Strategist
+3. AI CTO
+4. AI CMO
+5. Integrations and Project Workspace
+6. Platform Administration
+
+## 6. Functional Requirements
+
+### 6.1 Authentication and User Management
+
+- FR-001: User registration and login.
+- FR-002: Password recovery.
+- FR-003: User profile management.
+- FR-004: Multiple startup project management.
+- FR-005: Organization and member management.
+- FR-006: Secure external account integrations.
+
+### 6.2 Founder Dashboard
+
+- FR-007: Display startup projects.
+- FR-008: Display agent execution status.
+- FR-009: Display workflow progress and recent activity.
+- FR-010: Display pending approvals.
+- FR-011: Display generated reports and artifacts.
+- FR-012: Display AI usage and consumption.
+
+### 6.3 Agent 1 – AI Business Strategist
+
+Purpose: Evaluate startup ideas and provide evidence-based business recommendations.
+
+Requirements:
+- FR-013: Accept startup ideas through natural language.
+- FR-014: Ask clarifying questions.
+- FR-015: Identify target customers and customer problems.
+- FR-016: Research market opportunities.
+- FR-017: Analyze competitors.
+- FR-018: Recommend business models.
+- FR-019: Generate SWOT analysis.
+- FR-020: Generate structured validation reports.
+- FR-021: Include research sources and evidence.
+- FR-022: Recommend MVP features.
+- FR-023: Support human approval and rejection.
+
+Deliverables:
+- Idea summary.
+- Problem-solution analysis.
+- Customer personas.
+- Market research.
+- Competitor analysis.
+- Business model recommendations.
+- SWOT analysis.
+- MVP feature recommendations.
+- Validation report.
+
+### 6.4 Agent 2 – AI CTO
+
+Purpose: Act as the startup's technical co-founder, guiding the founder through product planning and software development.
+
+**A. Product Discovery and Technical Consultation**
+
+- FR-024: Receive approved startup information from Agent 1.
+- FR-025: Conduct conversational product discovery.
+- FR-026: Understand users, features and business requirements.
+- FR-027: Recommend suitable technology stacks.
+- FR-028: Explain technical decisions.
+- FR-029: Identify technical risks.
+- FR-030: Recommend an MVP development strategy.
+
+**B. Product and Architecture Planning**
+
+- FR-031: Generate Product Requirements Documents.
+- FR-032: Generate system architecture.
+- FR-033: Design database schemas.
+- FR-034: Generate API specifications.
+- FR-035: Generate user stories and development tasks.
+- FR-036: Create implementation milestones.
+- FR-037: Obtain founder approval before development.
+
+**C. Application Development**
+
+- FR-038: Start code generation only after plan approval.
+- FR-039: Generate frontend and backend code.
+- FR-040: Generate database models and migrations.
+- FR-041: Generate APIs and integrations.
+- FR-042: Maintain persistent project workspaces.
+- FR-043: Modify existing code based on user instructions.
+- FR-044: Preserve previous approved changes.
+- FR-045: Display development progress.
+
+**D. Testing and Preview**
+
+- FR-046: Execute generated code in isolated environments.
+- FR-047: Run automated tests.
+- FR-048: Perform linting and security checks.
+- FR-049: Generate live application previews.
+- FR-050: Allow founders to test applications.
+- FR-051: Support iterative modifications.
+- FR-052: Display code changes and test results.
+
+**E. Human Approval and GitHub Integration**
+
+- FR-053: Require approval before application development.
+- FR-054: Require approval before GitHub pushes.
+- FR-055: Support GitHub OAuth/App integration.
+- FR-056: Create or connect authorized repositories.
+- FR-057: Create feature branches.
+- FR-058: Commit and push approved changes.
+- FR-059: Create pull requests.
+- FR-060: Maintain code and commit history.
+- FR-061: Support rejection of proposed changes.
+
+Agent 2 must provide two separate approval checkpoints: product-plan approval and GitHub change approval. Application preview and iterative development should remain possible without authorizing a GitHub push.
+
+Deliverables:
+- Technical consultation.
+- Approved PRD.
+- System architecture.
+- Database schema.
+- API documentation.
+- Working MVP.
+- Test reports.
+- Preview URL.
+- GitHub repository and commit history.
+
+### 6.5 Agent 3 – AI CMO
+
+Purpose: Develop startup marketing strategies and create marketing content.
+
+- FR-062: Receive startup and product information.
+- FR-063: Recommend brand positioning.
+- FR-064: Identify target audiences and marketing channels.
+- FR-065: Generate Instagram posts and captions.
+- FR-066: Generate LinkedIn posts.
+- FR-067: Generate blogs and website content.
+- FR-068: Generate content calendars.
+- FR-069: Generate product launch campaigns.
+- FR-070: Maintain brand voice consistency.
+- FR-071: Support content editing and approval.
+- FR-072: Generate social media visual assets.
+
+Deliverables:
+- Brand positioning.
+- Brand guidelines.
+- Instagram content.
+- LinkedIn content.
+- Blog articles.
+- Content calendar.
+- Launch campaign.
+- Marketing assets.
+
+Automatic social publishing is a future capability and must require explicit founder authorization.
+
+## 7. Agent Collaboration
+
+All three agents must share relevant startup context through a centralized project workspace.
+
+The central orchestrator will manage:
+- Task routing.
+- Agent execution.
+- Shared project context.
+- Workflow state.
+- Task dependencies.
+- Approval checkpoints.
+- Retry and failure recovery.
+
+Agent 1 provides validated business information to Agent 2. Agent 2 provides approved product information to Agent 3. Changes to important product requirements should notify dependent agents.
+
+## 8. Non-Functional Requirements
+
+- NFR-001: Design for at least 10,000 active users.
+- NFR-002: Target 99.9% monthly service availability.
+- NFR-003: p95 response time below 500 ms for ordinary non-AI APIs.
+- NFR-004: Secure authentication and authorization.
+- NFR-005: Strict multi-tenant data isolation.
+- NFR-006: Encryption in transit and at rest.
+- NFR-007: Centralized monitoring and observability.
+- NFR-008: Retry, timeout and failure-recovery mechanisms.
+- NFR-009: AI input, output and tool guardrails.
+- NFR-010: Per-tenant AI usage and cost tracking.
+- NFR-011: Modular and maintainable architecture.
+- NFR-012: Automated backups and tested recovery.
+
+## 9. Security and Guardrails
+
+- Role-based access control.
+- Tenant isolation and PostgreSQL Row-Level Security.
+- Prompt injection detection.
+- Tool permission allowlists.
+- Input and output validation.
+- PII and secret detection.
+- Isolated code execution.
+- CPU, memory and execution-time limits.
+- API rate limiting.
+- LLM token and cost budgets.
+- AWS Secrets Manager and KMS.
+- Audit logging.
+- Human approval for sensitive operations.
+
+Generated code must be treated as untrusted and must not receive unrestricted production credentials or infrastructure access.
+
+## 10. Proposed Technology Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | Next.js, TypeScript |
+| API Gateway | AWS API Gateway |
+| Authentication | Amazon Cognito |
+| Backend | FastAPI |
+| Agent orchestration | LangGraph |
+| Durable workflows | AWS Step Functions |
+| Messaging | Amazon SQS |
+| Event routing | Amazon EventBridge |
+| LLM gateway | LiteLLM / custom gateway |
+| LLM providers | OpenAI / Anthropic / AWS Bedrock |
+| Guardrails | NeMo Guardrails + custom validators |
+| Database | Amazon RDS PostgreSQL |
+| Vector database | Qdrant |
+| Cache | Amazon ElastiCache Redis |
+| Storage | Amazon S3 |
+| Code execution | Isolated Docker containers on ECS |
+| Monitoring | Prometheus and Grafana |
+| Logging | CloudWatch and Loki |
+| Tracing | OpenTelemetry |
+| Infrastructure | Terraform |
+| CI/CD | GitHub Actions |
+
+## 11. AWS Deployment
+
+The production environment will use:
+
+- CloudFront and AWS WAF.
+- API Gateway.
+- Cognito.
+- VPC with public and private subnets.
+- ECS Fargate for application services and agent workers.
+- Isolated execution tasks for generated applications.
+- RDS PostgreSQL.
+- ElastiCache Redis.
+- SQS and EventBridge.
+- Step Functions.
+- S3 and ECR.
+- IAM, KMS and Secrets Manager.
+- CloudWatch and observability infrastructure.
+
+The initial deployment should use one AWS region across multiple Availability Zones, with independently scalable API and agent worker services.
+
+## 12. Product Scope
+
+### MVP Release
+
+- User registration and authentication.
+- Multi-project founder dashboard.
+- Agent 1 idea validation.
+- Agent 2 technical consultation.
+- PRD and architecture generation.
+- Human-approved product planning.
+- Template-based full-stack MVP generation.
+- Persistent code workspace and iterative editing.
+- Isolated execution and live preview.
+- Automated tests and security checks.
+- Human-approved GitHub integration.
+- Agent 3 marketing content generation.
+- Shared project context.
+- Monitoring, logging and guardrails.
+
+### Future Releases
+
+- Advanced arbitrary codebase generation.
+- Autonomous deployment to production.
+- Social media publishing integrations.
+- Advanced marketing analytics.
+- More application templates.
+- Advanced collaboration and team management.
+- Multi-region deployment.
+
+## 13. Success Metrics
+
+- Idea validation completion rate.
+- Technical plan approval rate.
+- MVP build success rate.
+- Time to first working preview.
+- Automated test pass rate.
+- GitHub push success rate.
+- Marketing content approval rate.
+- Workflow completion rate.
+- Cost per completed workflow.
+- User retention and engagement.
+
+Primary product success metric: Time taken for a founder to move from an initial startup idea to a tested, functional MVP.
+
+## 14. Acceptance Criteria
+
+The first production release must demonstrate that:
+
+1. A founder can register and create a startup workspace.
+2. Agent 1 generates an evidence-supported idea validation report.
+3. Agent 2 conducts technical discovery and generates a development plan.
+4. The founder can approve or reject the plan.
+5. Agent 2 builds a functional MVP after approval.
+6. The founder can access and test an application preview.
+7. The founder can request iterative code changes.
+8. Generated code undergoes automated tests and security checks.
+9. GitHub operations require explicit authorization.
+10. Approved code can be committed to the correct repository and branch.
+11. Agent 3 generates product-grounded marketing content.
+12. Tenant isolation, guardrails and audit logging work correctly.
+13. Monitoring and alerting are operational.
+14. The system passes the agreed 10,000-active-user load test.
+
+## 15. Development Milestones
+
+1. Multi-tenant foundation, authentication and API layer.
+2. Agent 1 and research capabilities.
+3. Agent orchestration and durable workflows.
+4. Agent 2 technical consultation and product planning.
+5. Application generation and isolated preview.
+6. GitHub integration and human approval.
+7. Agent 3 marketing capabilities.
+8. Security, guardrails and observability.
+9. Terraform, CI/CD and AWS deployment.
+10. Load testing, optimization and production launch.
+
+---
+
+**End of Product Requirements Document.**
